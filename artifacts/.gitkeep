@@ -1,0 +1,4 @@
+# Run train_and_export_JAK2.py to generate:
+# - JAK2_model.joblib
+# - JAK2_quantile_transformer.joblib
+# - JAK2_preprocess_params.json

@@ -1,0 +1,16 @@
+{
+  "lab_float_Chem_ALT": ["Chem_ALT", "ALT", "丙氨酸氨基转移酶"],
+  "lab_float_Chem_AST": ["Chem_AST", "AST", "天冬氨酸氨基转移酶"],
+  "lab_float_Chem_HbA1c": ["Chem_HbA1c", "HbA1c", "糖化血红蛋白"],
+  "lab_float_Chem_HDL_C": ["Chem_HDL_C", "HDL_C", "HDL-C", "高密度脂蛋白"],
+  "lab_float_Chem_LDL_C": ["Chem_LDL_C", "LDL_C", "LDL-C", "低密度脂蛋白"],
+  "lab_float_Chem_TG": ["Chem_TG", "TG", "甘油三酯"],
+  "lab_float_Chem_TC": ["Chem_TC", "TC", "总胆固醇"],
+  "lab_float_Chem_CRP": ["Chem_CRP", "CRP", "C反应蛋白"],
+  "lab_float_Chem_GGT": ["Chem_GGT", "GGT", "γ-谷氨酰转移酶"],
+  "lab_float_CBC_WBC": ["CBC_WBC", "WBC", "白细胞"],
+  "lab_float_CBC_RBC": ["CBC_RBC", "RBC", "红细胞"],
+  "lab_float_CBC_Hb": ["CBC_Hb", "Hb", "血红蛋白"],
+  "lab_float_CBC_PLT": ["CBC_PLT", "PLT", "血小板"],
+  "sign_bmi": ["bmi", "BMI", "体重指数"]
+}
